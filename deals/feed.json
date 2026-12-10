@@ -1,7 +1,7 @@
 {
  "site": "https://shavelabayit.com",
  "currency": "ILS",
- "count": 81,
+ "count": 83,
  "deals": [
   {
    "id": "2026-11-29-bayit-29-1630",
@@ -21,6 +21,44 @@
    "img": "https://shavelabayit.com/deals/img/2026-11-29-bayit-29-1630.jpg",
    "pid": "1005012479524961",
    "thumb": "https://shavelabayit.com/deals/img/sm/2026-11-29-bayit-29-1630.webp"
+  },
+  {
+   "id": "2026-11-29-bayit-29-1900",
+   "name": "רצועת איטום דביקה לדלתות וחלונות",
+   "tag": "לחורף",
+   "store": "aliexpress",
+   "date": "2026-11-29",
+   "israel": false,
+   "il_text": null,
+   "il_from": null,
+   "ali": 8.0,
+   "ali_note": "מחיר לאפשרות הזולה, בזמן הפרסום",
+   "new_user_price": false,
+   "why": "98% ביקורות חיוביות, יותר מ-2,900 נמכרו. 5 או 10 מטר.",
+   "warn": "יש כמה עוביים (D, E, P, I), בוחרים לפי גודל הרווח שמודדים. המחיר לאפשרות הזולה.",
+   "link": "https://s.click.aliexpress.com/e/_c2J2t5xf",
+   "img": "https://shavelabayit.com/deals/img/2026-11-29-bayit-29-1900.jpg",
+   "pid": "1005012013972697",
+   "thumb": "https://shavelabayit.com/deals/img/sm/2026-11-29-bayit-29-1900.webp"
+  },
+  {
+   "id": "2026-11-29-bayit-29-2130",
+   "name": "פעמון וידאו אלחוטי WiFi עם מצלמה",
+   "tag": "לבית",
+   "store": "aliexpress",
+   "date": "2026-11-29",
+   "israel": false,
+   "il_text": null,
+   "il_from": null,
+   "ali": 125.0,
+   "ali_note": "מחיר לאפשרות הזולה, בזמן הפרסום",
+   "new_user_price": false,
+   "why": "98% ביקורות חיוביות, יותר מ-500 נמכרו. ראיית לילה, סוללה 1000mAh.",
+   "warn": "עובד עם WiFi של 2.4GHz ואפליקציית Tuya. כרטיס זיכרון לא כלול, לבדוק בעמוד אם הצלצול הפנימי כלול באפשרות שבוחרים.",
+   "link": "https://s.click.aliexpress.com/e/_c3es0CCH",
+   "img": "https://shavelabayit.com/deals/img/2026-11-29-bayit-29-2130.jpg",
+   "pid": "1005010653541159",
+   "thumb": "https://shavelabayit.com/deals/img/sm/2026-11-29-bayit-29-2130.webp"
   },
   {
    "id": "2026-11-28-bayit-28-1900",
@@ -975,7 +1013,7 @@
   {
    "id": "2026-11-15-bayit-15-3",
    "name": "מטחנת קפה קונית חשמלית 25 דרגות",
-   "tag": "לקראת Black Friday",
+   "tag": "לקפה",
    "store": "aliexpress",
    "date": "2026-11-15",
    "israel": false,
@@ -1032,7 +1070,7 @@
   {
    "id": "2026-11-11-bayit-1",
    "name": "מתג חכם WiFi לדוד, 40 אמפר",
-   "tag": "11.11 · בית חכם",
+   "tag": "בית חכם",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
@@ -1051,7 +1089,7 @@
   {
    "id": "2026-11-11-bayit-2",
    "name": "מנורת שקיעה RGB עם שלט",
-   "tag": "11.11 · אווירה",
+   "tag": "אווירה",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
@@ -1070,7 +1108,7 @@
   {
    "id": "2026-11-11-bayit-3",
    "name": "מייבש נעליים חשמלי מתקפל עם UV",
-   "tag": "11.11 · חורף",
+   "tag": "חורף",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
@@ -1089,7 +1127,7 @@
   {
    "id": "2026-11-11-bayit-4",
    "name": "קופסת אוכל חשמלית מחממת 1.5 ליטר",
-   "tag": "11.11 · למטבח",
+   "tag": "למטבח",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
@@ -1108,7 +1146,7 @@
   {
    "id": "2026-11-11-bayit-5",
    "name": "מכשיר אדים קרים 3 ליטר",
-   "tag": "⏰ *שעות אחרונות של יום 11.11*",
+   "tag": "חורף",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
