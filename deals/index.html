@@ -31,6 +31,11 @@ h1{font:900 clamp(26px,5vw,38px)/1.1 "Rubik",sans-serif;margin:0}
 .il{font-size:14px;color:#6b6a63;margin:0}
 .ali{font:800 22px/1.2 "Rubik",sans-serif;margin:0}
 .ali small{display:block;font:400 12px "Rubik",sans-serif;color:#6b6a63}
+.brands{max-width:1100px;margin:16px auto 0;padding:0 16px}
+.bh{margin:0 0 8px;font:700 16px "Rubik",sans-serif;display:flex;justify-content:space-between;gap:10px}
+.bh a{color:#171715;font-weight:600;font-size:14px}
+.brow{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+.bchip{flex:0 0 auto;background:#171715;color:#fff;text-decoration:none;font:800 15px "Rubik",sans-serif;border-radius:12px;padding:10px 14px}
 details{font-size:14px;color:#3d3c37}
 summary{cursor:pointer;font-weight:600}
 details p{margin:6px 0 0}
@@ -55,9 +60,30 @@ var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||ev.metaKey||ev.ctrlKey)re
 <header class="top"><div class="wrap"><div class="head"><img src="../img/logo.png" alt="שווה לבית ולמטבח">
 <div><h1>כל הדילים במקום אחד</h1><p class="sub">כל מה שפרסמנו בקבוצת שווה לבית ולמטבח, מהחדש לישן</p></div>
 <a class="join" href="https://chat.whatsapp.com/GAi11NrXDxNHaJfQYk0z0G" rel="noopener" data-join><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.8 5.2 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.3z"/></svg><span>לקבוצת הוואטסאפ</span></a></div></div></header>
+<div class="brands"><p class="bh">מותגים עם חנות רשמית <a href="/brands/">לכל המותגים ←</a></p><div class="brow"><a class="bchip" href="/brands/sonoff/" dir="ltr">SONOFF</a><a class="bchip" href="/brands/moes/" dir="ltr">MOES</a><a class="bchip" href="/brands/inkbird/" dir="ltr">INKBIRD</a><a class="bchip" href="/brands/thermopro/" dir="ltr">ThermoPro</a><a class="bchip" href="/brands/niimbot/" dir="ltr">NIIMBOT</a><a class="bchip" href="/brands/seemagic/" dir="ltr">Seemagic</a></div></div>
 <div class="tools"><input id="q" type="search" placeholder="חיפוש מוצר…" aria-label="חיפוש מוצר"></div>
 <div class="chips" role="group" aria-label="קטגוריה"><button class="chip" type="button" data-t="" aria-pressed="true">הכל</button><button class="chip" type="button" data-t="__il" id="il" aria-pressed="false">📦 משלוח מישראל</button><button class="chip" type="button" data-t="אווירה" aria-pressed="false">אווירה</button><button class="chip" type="button" data-t="אמבטיה" aria-pressed="false">אמבטיה</button><button class="chip" type="button" data-t="בית חכם" aria-pressed="false">בית חכם</button><button class="chip" type="button" data-t="חורף" aria-pressed="false">חורף</button><button class="chip" type="button" data-t="לאירוח" aria-pressed="false">לאירוח</button><button class="chip" type="button" data-t="לאמבטיה" aria-pressed="false">לאמבטיה</button><button class="chip" type="button" data-t="לבית" aria-pressed="false">לבית</button><button class="chip" type="button" data-t="לחדר השינה" aria-pressed="false">לחדר השינה</button><button class="chip" type="button" data-t="לחורף" aria-pressed="false">לחורף</button><button class="chip" type="button" data-t="לכביסה" aria-pressed="false">לכביסה</button><button class="chip" type="button" data-t="למטבח" aria-pressed="false">למטבח</button><button class="chip" type="button" data-t="למשרד" aria-pressed="false">למשרד</button><button class="chip" type="button" data-t="לקפה" aria-pressed="false">לקפה</button><button class="chip" type="button" data-t="לרכב" aria-pressed="false">לרכב</button><button class="chip" type="button" data-t="לשירותים" aria-pressed="false">לשירותים</button><button class="chip" type="button" data-t="מתנה" aria-pressed="false">מתנה</button><button class="chip" type="button" data-t="ניקיון" aria-pressed="false">ניקיון</button><button class="chip" type="button" data-t="סדר" aria-pressed="false">סדר</button><button class="chip" type="button" data-t="סידור" aria-pressed="false">סידור</button><button class="chip" type="button" data-t="עיצוב" aria-pressed="false">עיצוב</button><button class="chip" type="button" data-t="תאורה" aria-pressed="false">תאורה</button></div>
-<main class="grid" id="grid"><article class="card" data-t="לקפה" data-il="" data-q="מקציף חלב חשמלי נטען לקפה">
+<main class="grid" id="grid"><article class="card" data-t="סידור" data-il="" data-q="סט 6 קופסאות אחסון מנירוסטה עם מכסים סידור">
+<img src="img/2026-12-22-bayit-23-1.jpg" alt="סט 6 קופסאות אחסון מנירוסטה עם מכסים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">סידור</span><span>פורסם 22.12</span></div>
+<h2 class="name">סט 6 קופסאות אחסון מנירוסטה עם מכסים</h2><p class="ali">הדיל שלנו: 42 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-8,000 נמכרו, נכנסות אחת בתוך השנייה, אטומות ושקופות מלמעלה, למקרר ולארוחות לעבודה</p><p>⚠️ שימו לב: לא מכניסים למיקרוגל עם הקופסה. לבדוק בעמוד את הנפח של כל קופסה.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3bQrIid" target="_blank" rel="sponsored nofollow noopener" data-deal="סט 6 קופסאות אחסון מנירוסטה עם מכסים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="למטבח" data-il="" data-q="מכשיר איטום שקיות נטען עם חותך למטבח">
+<img src="img/2026-12-21-bayit-23-4.jpg" alt="מכשיר איטום שקיות נטען עם חותך" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">למטבח</span><span>פורסם 21.12</span></div>
+<h2 class="name">מכשיר איטום שקיות נטען עם חותך</h2><p class="ali">הדיל שלנו: 13 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-6,200 נמכרו, סוגר מחדש שקית חטיף או קפה בהעברה אחת, והחותך פותח אותה שוב</p><p>⚠️ שימו לב: עובד על שקיות ניילון ופלסטיק, לא על שקיות נייר. נטען ב-USB.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4L5IxP3" target="_blank" rel="sponsored nofollow noopener" data-deal="מכשיר איטום שקיות נטען עם חותך">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="למטבח" data-il="" data-q="משקל מטבח דיגיטלי למטבח">
+<img src="img/2026-12-20-bayit-5.jpg" alt="משקל מטבח דיגיטלי" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">למטבח</span><span>פורסם 20.12</span></div>
+<h2 class="name">משקל מטבח דיגיטלי</h2><p class="il">משקלי מטבח דיגיטליים בארץ: מ-44 ₪</p><p class="ali">הדיל שלנו: 21 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-3,400 נמכרו, משטח נירוסטה</p><p>⚠️ יש גרסאות שונות לפי משקל מקסימלי, המחיר לאפשרות הזולה. לבדוק מה בוחרים.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4PWorHH" target="_blank" rel="sponsored nofollow noopener" data-deal="משקל מטבח דיגיטלי">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="למטבח" data-il="" data-q="6 מכסי סיליקון נמתחים לקערות וסירים למטבח">
+<img src="img/2026-12-18-bayit-21-5.jpg" alt="6 מכסי סיליקון נמתחים לקערות וסירים" loading="lazy" width="600" height="600">
+<div class="body"><div class="meta"><span class="tag">למטבח</span><span>פורסם 18.12</span></div>
+<h2 class="name">6 מכסי סיליקון נמתחים לקערות וסירים</h2><p class="il">סט 6 מכסי סיליקון בחנות בארץ: 68 ₪</p><p class="ali">הדיל שלנו: 10 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
+<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-3,900 נמכרו, נמתחים על קערה, סיר או חצי אבטיח, וחוסכים ניילון נצמד</p><p>⚠️ שימו לב: לא נמתחים על כלים מרובעים. שוטפים במים חמים וסבון.</p></details>
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3XuG9U5" target="_blank" rel="sponsored nofollow noopener" data-deal="6 מכסי סיליקון נמתחים לקערות וסירים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="לקפה" data-il="" data-q="מקציף חלב חשמלי נטען לקפה">
 <img src="img/2026-11-29-bayit-29-1630.jpg" alt="מקציף חלב חשמלי נטען" loading="lazy" width="600" height="600">
 <div class="body"><div class="meta"><span class="tag">לקפה</span><span>פורסם 29.11</span></div>
 <h2 class="name">מקציף חלב חשמלי נטען</h2><p class="ali">הדיל שלנו: 17 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
@@ -147,22 +173,12 @@ var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||ev.metaKey||ev.ctrlKey)re
 <div class="body"><div class="meta"><span class="tag">למטבח</span><span>פורסם 24.11</span></div>
 <h2 class="name">מרסס שמן מנירוסטה</h2><p class="ali">הדיל שלנו: 22 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
 <details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-4,000 נמכרו.</p><p>⚠️ עובד עם שמן נוזלי רגיל, שמנים סמיכים עלולים לסתום את הפיה.</p></details>
-<a class="buy" href="https://s.click.aliexpress.com/e/_c3qgR0CH" target="_blank" rel="sponsored nofollow noopener" data-deal="מרסס שמן מנירוסטה">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="סידור" data-il="" data-q="סט 6 קופסאות אחסון מנירוסטה עם מכסים סידור">
-<img src="img/2026-11-23-bayit-23-1.jpg" alt="סט 6 קופסאות אחסון מנירוסטה עם מכסים" loading="lazy" width="600" height="600">
-<div class="body"><div class="meta"><span class="tag">סידור</span><span>פורסם 23.11</span></div>
-<h2 class="name">סט 6 קופסאות אחסון מנירוסטה עם מכסים</h2><p class="ali">הדיל שלנו: 42 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
-<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-8,000 נמכרו, נכנסות אחת בתוך השנייה, אטומות ושקופות מלמעלה, למקרר ולארוחות לעבודה</p><p>⚠️ שימו לב: לא מכניסים למיקרוגל עם הקופסה. לבדוק בעמוד את הנפח של כל קופסה.</p></details>
-<a class="buy" href="https://s.click.aliexpress.com/e/_c3bQrIid" target="_blank" rel="sponsored nofollow noopener" data-deal="סט 6 קופסאות אחסון מנירוסטה עם מכסים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="סידור" data-il="" data-q="מתקן נשלף לסירים, מחבתות ומכסים סידור">
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3qgR0CH" target="_blank" rel="sponsored nofollow noopener" data-deal="מרסס שמן מנירוסטה">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="סידור" data-il="" data-q="מתקן נשלף לסירים, מחבתות ומכסים סידור">
 <img src="img/2026-11-23-bayit-23-2.jpg" alt="מתקן נשלף לסירים, מחבתות ומכסים" loading="lazy" width="600" height="600">
 <div class="body"><div class="meta"><span class="tag">סידור</span><span>פורסם 23.11</span></div>
 <h2 class="name">מתקן נשלף לסירים, מחבתות ומכסים</h2><p class="ali">הדיל שלנו: 42 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
 <details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-2,800 נמכרו, מסדר את הארון התחתון כך שכל מחבת עומדת לבד ונשלפת בלי להוציא את כולן</p><p>⚠️ שימו לב: מתרחב לפי רוחב הארון, למדוד את הארון לפני שמזמינים.</p></details>
-<a class="buy" href="https://s.click.aliexpress.com/e/_c3FXLlBT" target="_blank" rel="sponsored nofollow noopener" data-deal="מתקן נשלף לסירים, מחבתות ומכסים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="למטבח" data-il="" data-q="מכשיר איטום שקיות נטען עם חותך למטבח">
-<img src="img/2026-11-23-bayit-23-4.jpg" alt="מכשיר איטום שקיות נטען עם חותך" loading="lazy" width="600" height="600">
-<div class="body"><div class="meta"><span class="tag">למטבח</span><span>פורסם 23.11</span></div>
-<h2 class="name">מכשיר איטום שקיות נטען עם חותך</h2><p class="ali">הדיל שלנו: 13 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
-<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-6,200 נמכרו, סוגר מחדש שקית חטיף או קפה בהעברה אחת, והחותך פותח אותה שוב</p><p>⚠️ שימו לב: עובד על שקיות ניילון ופלסטיק, לא על שקיות נייר. נטען ב-USB.</p></details>
-<a class="buy" href="https://s.click.aliexpress.com/e/_c4L5IxP3" target="_blank" rel="sponsored nofollow noopener" data-deal="מכשיר איטום שקיות נטען עם חותך">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="סידור" data-il="" data-q="קופסת אחסון ארוכה ושקופה למקרר סידור">
+<a class="buy" href="https://s.click.aliexpress.com/e/_c3FXLlBT" target="_blank" rel="sponsored nofollow noopener" data-deal="מתקן נשלף לסירים, מחבתות ומכסים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="סידור" data-il="" data-q="קופסת אחסון ארוכה ושקופה למקרר סידור">
 <img src="img/2026-11-23-bayit-23-5.jpg" alt="קופסת אחסון ארוכה ושקופה למקרר" loading="lazy" width="600" height="600">
 <div class="body"><div class="meta"><span class="tag">סידור</span><span>פורסם 23.11</span></div>
 <h2 class="name">קופסת אחסון ארוכה ושקופה למקרר</h2><p class="ali">הדיל שלנו: 17 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
@@ -192,12 +208,7 @@ var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||ev.metaKey||ev.ctrlKey)re
 <div class="body"><div class="meta"><span class="tag">למטבח</span><span>פורסם 21.11</span></div>
 <h2 class="name">מתקן סבון קצף אוטומטי לקיר</h2><p class="il">מתקן סבון קצף אוטומטי בחנות בארץ: 128 ₪</p><p class="ali">הדיל שלנו: 45 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
 <details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-4,100 נמכרו, מגישים יד ומקבלים קצף, בלי לגעת בבקבוק עם ידיים מלוכלכות מהבישול</p><p>⚠️ שימו לב: נטען ב-USB-C. ממלאים בסבון נוזלי רגיל ומדללים במים לפי ההוראות.</p></details>
-<a class="buy" href="https://s.click.aliexpress.com/e/_c4CTv7vP" target="_blank" rel="sponsored nofollow noopener" data-deal="מתקן סבון קצף אוטומטי לקיר">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="למטבח" data-il="" data-q="6 מכסי סיליקון נמתחים לקערות וסירים למטבח">
-<img src="img/2026-11-21-bayit-21-5.jpg" alt="6 מכסי סיליקון נמתחים לקערות וסירים" loading="lazy" width="600" height="600">
-<div class="body"><div class="meta"><span class="tag">למטבח</span><span>פורסם 21.11</span></div>
-<h2 class="name">6 מכסי סיליקון נמתחים לקערות וסירים</h2><p class="il">סט 6 מכסי סיליקון בחנות בארץ: 68 ₪</p><p class="ali">הדיל שלנו: 10 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
-<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-3,900 נמכרו, נמתחים על קערה, סיר או חצי אבטיח, וחוסכים ניילון נצמד</p><p>⚠️ שימו לב: לא נמתחים על כלים מרובעים. שוטפים במים חמים וסבון.</p></details>
-<a class="buy" href="https://s.click.aliexpress.com/e/_c3XuG9U5" target="_blank" rel="sponsored nofollow noopener" data-deal="6 מכסי סיליקון נמתחים לקערות וסירים">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="ניקיון" data-il="" data-q="שואב אלחוטי xiaomi g30 max ניקיון">
+<a class="buy" href="https://s.click.aliexpress.com/e/_c4CTv7vP" target="_blank" rel="sponsored nofollow noopener" data-deal="מתקן סבון קצף אוטומטי לקיר">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="ניקיון" data-il="" data-q="שואב אלחוטי xiaomi g30 max ניקיון">
 <img src="img/2026-11-21-bayit-21-338171.jpg" alt="שואב אלחוטי Xiaomi G30 Max" loading="lazy" width="600" height="600">
 <div class="body"><div class="meta"><span class="tag">ניקיון</span><span>פורסם 21.11</span></div>
 <h2 class="name">שואב אלחוטי Xiaomi G30 Max</h2><p class="il">אותו דגם בחנות בארץ (זאפ): מ-1,876 ₪</p><p class="ali">הדיל שלנו: 1414 ₪<small>מחיר לאפשרות הזולה, בזמן הפרסום</small></p>
@@ -372,12 +383,7 @@ var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||ev.metaKey||ev.ctrlKey)re
 <div class="body"><div class="meta"><span class="tag">אמבטיה</span><span>פורסם 10.11</span></div>
 <h2 class="name">מסננת סיליקון לניקוז</h2><p class="ali">הדיל שלנו: 8 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
 <details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, כמעט 2,000 נמכרו, תופסת שערות</p><p>⚠️ יש כמה צבעים וגדלים, לבדוק שהמידה מתאימה לניקוז שלכם.</p></details>
-<a class="buy" href="https://s.click.aliexpress.com/e/_c2zpH6rd" target="_blank" rel="sponsored nofollow noopener" data-deal="מסננת סיליקון לניקוז">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="למטבח" data-il="" data-q="משקל מטבח דיגיטלי למטבח">
-<img src="img/2026-11-09-bayit-5.jpg" alt="משקל מטבח דיגיטלי" loading="lazy" width="600" height="600">
-<div class="body"><div class="meta"><span class="tag">למטבח</span><span>פורסם 09.11</span></div>
-<h2 class="name">משקל מטבח דיגיטלי</h2><p class="il">משקלי מטבח דיגיטליים בארץ: מ-44 ₪</p><p class="ali">הדיל שלנו: 21 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
-<details><summary>למה בחרנו ומה לבדוק</summary><p>✅ 98% ביקורות חיוביות, יותר מ-3,400 נמכרו, משטח נירוסטה</p><p>⚠️ יש גרסאות שונות לפי משקל מקסימלי, המחיר לאפשרות הזולה. לבדוק מה בוחרים.</p></details>
-<a class="buy" href="https://s.click.aliexpress.com/e/_c4PWorHH" target="_blank" rel="sponsored nofollow noopener" data-deal="משקל מטבח דיגיטלי">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="למטבח" data-il="" data-q="משאבת מים נטענת לבקבוק גלון למטבח">
+<a class="buy" href="https://s.click.aliexpress.com/e/_c2zpH6rd" target="_blank" rel="sponsored nofollow noopener" data-deal="מסננת סיליקון לניקוז">לקנייה בעליאקספרס</a></div></article><article class="card" data-t="למטבח" data-il="" data-q="משאבת מים נטענת לבקבוק גלון למטבח">
 <img src="img/2026-11-09-bayit-6.jpg" alt="משאבת מים נטענת לבקבוק גלון" loading="lazy" width="600" height="600">
 <div class="body"><div class="meta"><span class="tag">למטבח</span><span>פורסם 09.11</span></div>
 <h2 class="name">משאבת מים נטענת לבקבוק גלון</h2><p class="il">משאבות מים נטענות לבקבוק בארץ: מ-129 ₪</p><p class="ali">הדיל שלנו: 42 ₪<small>מחיר רגיל לאפשרות הזולה, בזמן הפרסום</small></p>
